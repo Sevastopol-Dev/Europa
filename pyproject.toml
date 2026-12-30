@@ -9,6 +9,9 @@ description = "Experimental Moving Target Defense framework"
 requires-python = ">=3.11"
 dependencies = []
 
+[project.scripts]
+europa = "europa.cli:main"
+
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
 
